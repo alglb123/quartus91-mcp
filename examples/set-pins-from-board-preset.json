@@ -1,0 +1,32 @@
+{
+  "projectPath": "my_project/demo.qpf",
+  "boardPreset": "maxii_epm1270t144c5_lab",
+  "resourceBindings": [
+    {
+      "resource": "clock",
+      "signal": "clk"
+    },
+    {
+      "resource": "button",
+      "signal": "btn"
+    },
+    {
+      "resource": "logic_input_8",
+      "signal": "din",
+      "count": 4
+    },
+    {
+      "resource": "logic_output_5",
+      "signal": "q",
+      "count": 4
+    },
+    {
+      "resource": "seven_segment_segments",
+      "signal": "seg"
+    },
+    {
+      "resource": "seven_segment_digits",
+      "signal": "cat"
+    }
+  ]
+}

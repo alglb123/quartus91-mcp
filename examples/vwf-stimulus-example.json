@@ -1,0 +1,78 @@
+{
+  "projectPath": "my_project/demo.qpf",
+  "outputFile": "demo_stimulus.vwf",
+  "attachToProject": true,
+  "simulationTime": 500,
+  "timeUnit": "ns",
+  "requirementsText": "clk 20 ns period; rst_n low for 40 ns then high; din drives 0x01, 0x02, 0x04, 0x08 every 20 ns; start pulses high for one clock cycle.",
+  "signals": [
+    {
+      "name": "clk",
+      "direction": "INPUT"
+    },
+    {
+      "name": "rst_n",
+      "direction": "INPUT",
+      "defaultValue": 0
+    },
+    {
+      "name": "din",
+      "width": 8,
+      "direction": "INPUT",
+      "defaultValue": "0x00",
+      "radix": "Hexadecimal"
+    },
+    {
+      "name": "start",
+      "direction": "INPUT",
+      "defaultValue": 0
+    },
+    {
+      "name": "done",
+      "direction": "OUTPUT"
+    },
+    {
+      "name": "dout",
+      "width": 8,
+      "direction": "OUTPUT",
+      "radix": "Hexadecimal"
+    }
+  ],
+  "clocks": [
+    {
+      "signal": "clk",
+      "period": 20,
+      "dutyCycle": 50
+    }
+  ],
+  "events": [
+    {
+      "signal": "rst_n",
+      "time": 40,
+      "value": 1
+    }
+  ],
+  "pulses": [
+    {
+      "signal": "start",
+      "start": 80,
+      "width": 20,
+      "activeValue": 1,
+      "inactiveValue": 0
+    }
+  ],
+  "sequences": [
+    {
+      "signal": "din",
+      "width": 8,
+      "start": 60,
+      "step": 20,
+      "values": [
+        "0x01",
+        "0x02",
+        "0x04",
+        "0x08"
+      ]
+    }
+  ]
+}

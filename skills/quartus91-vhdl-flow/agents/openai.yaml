@@ -1,0 +1,10 @@
+interface:
+  display_name: "Quartus 9.1 VHDL Flow"
+  short_description: "Build and simulate Quartus II 9.1 VHDL projects"
+  default_prompt: "Use $quartus91-vhdl-flow to create a Quartus II 9.1 VHDL project, generate a .vwf simulation file, lock board pins, and run simulation or compile checks."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "quartus91"
+      description: "Local MCP server for controlling Quartus II 9.1 command-line tools."

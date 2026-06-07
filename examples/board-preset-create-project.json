@@ -1,0 +1,28 @@
+{
+  "projectDir": "my_project",
+  "projectName": "demo",
+  "revision": "demo",
+  "boardPreset": "maxii_epm1270t144c5_lab",
+  "topLevelEntity": "demo",
+  "sourceFiles": [
+    "demo.vhd"
+  ],
+  "resourceBindings": [
+    {
+      "resource": "clock",
+      "signal": "clk"
+    },
+    {
+      "resource": "reset",
+      "signal": "reset"
+    },
+    {
+      "resource": "seven_segment_segments",
+      "signal": "seg"
+    },
+    {
+      "resource": "seven_segment_digits",
+      "signal": "cat"
+    }
+  ]
+}

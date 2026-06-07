@@ -1,0 +1,34 @@
+{
+  "projectPath": "my_project/demo.qpf",
+  "boardPreset": "maxii_epm1270t144c5_lab",
+  "resourceBindings": [
+    {
+      "resource": "lcd12864_control",
+      "signal": "lcd"
+    },
+    {
+      "resource": "lcd12864_data",
+      "signal": "lcd_data"
+    },
+    {
+      "resource": "uart1",
+      "signal": "uart1"
+    },
+    {
+      "resource": "vga",
+      "signal": "vga"
+    },
+    {
+      "resource": "adc_ads7816",
+      "signal": "adc"
+    },
+    {
+      "resource": "dac_tlv5638",
+      "signal": "dac"
+    },
+    {
+      "resource": "i2c_shared",
+      "signal": "i2c"
+    }
+  ]
+}

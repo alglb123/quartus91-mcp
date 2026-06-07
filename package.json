@@ -1,0 +1,27 @@
+{
+  "name": "quartus91-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for controlling Quartus II 9.1 from agents.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "quartus91-mcp": "src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "keywords": [
+    "mcp",
+    "quartus",
+    "fpga",
+    "altera"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "quartus91": {
+      "command": "node",
+      "args": [
+        "C:\\path\\to\\quartus91-mcp\\src\\server.js"
+      ],
+      "env": {
+        "QUARTUS91_ROOT": "C:\\altera\\91\\quartus"
+      }
+    }
+  }
+}

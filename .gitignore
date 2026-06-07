@@ -1,0 +1,16 @@
+node_modules/
+*.log
+tmp/
+.DS_Store
+
+# Quartus-generated outputs when users create test projects inside the repo.
+db/
+incremental_db/
+output_files/
+simulation/
+*.bak.quartus91-*
+*.rpt
+*.summary
+*.sof
+*.pof
+*.jic
